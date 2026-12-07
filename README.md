@@ -47,7 +47,7 @@ Soy **Peter**, técnico en Sistemas Microinformáticos y Redes. Me apasiona **cr
 | --- | --- | --- |
 | 🌐 **[Web-Presentacion](https://github.com/Kaoba80/Web-Presentacion)**<br><sub>[Ver la web](https://kaoba80.github.io/Web-Presentacion/)</sub> | Mi portfolio personal: interactivo, bilingüe y responsivo, con minijuegos en Canvas y un piano digital. | HTML · CSS · JavaScript |
 | 📱 **[Fidelidad_Multimarca](https://github.com/Kaoba80/Fidelidad_Multimarca)** | App Android de fidelización para una red de locales: puntos, ofertas y código QR personal. | Kotlin · Java · Firebase |
-| 🎬 **[FKNetflix](https://github.com/Kaoba80/FKNetflix)** | Clon de la interfaz de Netflix con portada interactiva. | Bootstrap · jQuery |
+| 🎬 **[FKNetflix](https://github.com/Kaoba80/FKNetflix)**<br><sub>[Ver demo](https://kaoba80.github.io/FKNetflix/)</sub> | Clon de la interfaz de Netflix con portada interactiva. | Bootstrap · jQuery |
 | 🌿 **[KM-PT19](https://github.com/Kaoba80/KM-PT19)** | Práctica en equipo con ramas, pull requests y resolución de conflictos. | Git · GitHub |
 
 <p align="center">
